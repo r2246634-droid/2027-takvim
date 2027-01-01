@@ -1,0 +1,23 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local logs & caches
+*.log
+npm-debug.log*
+node_modules/
+.vercel/
+.env
+.env.*
+
+# Note: `fotograflar/` and background audio (`Shameless.mp3`) are intentionally tracked!
